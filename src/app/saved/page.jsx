@@ -22,7 +22,7 @@ export default function SavedPage() {
                     Belum ada Pokémon yang ditangkap.
                 </p>
             ) : (
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 mx-5">
+                <div className="grid grid-cols-1 lg:grid-cols-4 gap-5 mx-5">
                     {savedPokemons.map((item) => (
                         <div key={item.id}>
                             <div
